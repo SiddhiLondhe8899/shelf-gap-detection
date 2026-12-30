@@ -1,0 +1,10 @@
+data/shelves/
+__pycache__/
+.pytest_cache/
+runs/
+
+runs/
+*.pt
+*.zip
+__pycache__/
+.pytest_cache/
